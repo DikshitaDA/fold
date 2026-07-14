@@ -1,5 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 Hi
+=======
+Hello
+>>>>>>> second
 =======
 Hello
 >>>>>>> second
